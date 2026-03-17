@@ -1,0 +1,463 @@
+{
+  "invoice": {
+    "invoiceId": "c1fa73b6-e3ad-49f8-8bb1-fca849cc0b22",
+    "invoiceNo": "25-11",
+    "accountId": "3de1c7d4-a96c-4b39-a2fe-3e92d73f8249",
+    "date": "2025-04-01",
+    "dateObj": {
+      "date": "04/01/2025"
+    },
+    "dueDate": "2025-05-01",
+    "dueDateObj": {
+      "date": "05/01/2025"
+    },
+    "amount": "944",
+    "amountObj": {
+      "fv": "944.00",
+      "v": "944.0"
+    },
+    "discount": "0",
+    "discountObj": {
+      "fv": "0.00",
+      "v": "0.0"
+    },
+    "netCharge": "0",
+    "netChargeObj": {
+      "fv": "0.00",
+      "v": "0.0"
+    },
+    "tax": "0",
+    "taxObj": {
+      "fv": "0.00",
+      "v": "0.0"
+    },
+    "grossAmount": "944",
+    "grossAmountObj": {
+      "fv": "944.00",
+      "v": "944.0"
+    },
+    "fromDate": "2025-03-01",
+    "fromDateObj": {
+      "date": "03/01/2025"
+    },
+    "toDate": "2025-03-31",
+    "toDateObj": {
+      "date": "03/31/2025"
+    },
+    "balance": "944",
+    "balanceObj": {
+      "fv": "944.00",
+      "v": "944.0"
+    },
+    "account": {
+      "accountNo": "ACCOUNT-Nov-0006",
+      "name": "AkzoNobel UAE",
+      "parentId": "301a9d60-ca1a-4ddf-9b21-743a42971129",
+      "status": "ACTIVE",
+      "currency": "THB",
+      "netTerm": "NET_30",
+      "addresses": {
+        "type": "BILLING",
+        "address1": "Po Box 28676",
+        "city": "Abu Dhabi",
+        "state": "Abu Dhabi",
+        "country": "THA",
+        "countryName": "Thailand",
+        "countryUUID": "a6ff10d6-18e9-444d-9b44-9a496ffc81ef",
+        "zip": "28676"
+      }
+    },
+    "billItems": [
+      {
+        "billId": "51eaf717-825c-4ae1-a950-09d251e1c391",
+        "description": "Cash Deposit Fee",
+        "quantity": "9",
+        "quantityObj": {
+          "fv": "9.00",
+          "v": "9.0"
+        },
+        "unitPrice": "20",
+        "unitPriceObj": {
+          "fv": "20.00",
+          "v": "20.0"
+        },
+        "amount": "180",
+        "amountObj": {
+          "fv": "180.00",
+          "v": "180.0"
+        },
+        "discount": "0",
+        "discountObj": {
+          "fv": "0.00",
+          "v": "0.0"
+        },
+        "netCharge": "0",
+        "netChargeObj": {
+          "fv": "0.00",
+          "v": "0.0"
+        },
+        "tax": "0",
+        "taxObj": {
+          "fv": "0.00",
+          "v": "0.0"
+        },
+        "grossAmount": "180",
+        "grossAmountObj": {
+          "fv": "180.00",
+          "v": "180.0"
+        },
+        "appName": "Cash Deposit",
+        "appCode": "COL-CAS-DEPS",
+        "priceUnitLabel": "",
+        "priceMethodType": "QUANTITY",
+        "unspc": "",
+        "adjustment": "false",
+        "itemType": "BILL_ITEM",
+        "svcTemplateId": "8255df40-a761-4165-adc7-b27c770f37d3",
+        "svcTemplateName": "",
+        "svcTemplateDescription": "",
+        "rca": "N",
+        "ct": "Usage",
+        "uom": "EA",
+        "totalAmount": "180",
+        "totalAmountObj": {
+          "fv": "180.00",
+          "v": "180.0"
+        },
+        "invoiceDirection": "Payin",
+        "unitPriceActual": "20",
+        "unitPriceActualObj": {
+          "fv": "20.00",
+          "v": "20.0"
+        },
+        "quantityActual": "9",
+        "quantityActualObj": {
+          "fv": "9.00",
+          "v": "9.0"
+        },
+        "customFields": ""
+      },
+      {
+        "billId": "edf9b63f-8b26-422b-bacd-c5806450c992",
+        "description": "Direct Debit Fee",
+        "quantity": "30",
+        "quantityObj": {
+          "fv": "30.00",
+          "v": "30.0"
+        },
+        "unitPrice": "3",
+        "unitPriceObj": {
+          "fv": "3.00",
+          "v": "3.0"
+        },
+        "amount": "90",
+        "amountObj": {
+          "fv": "90.00",
+          "v": "90.0"
+        },
+        "discount": "0",
+        "discountObj": {
+          "fv": "0.00",
+          "v": "0.0"
+        },
+        "netCharge": "0",
+        "netChargeObj": {
+          "fv": "0.00",
+          "v": "0.0"
+        },
+        "tax": "0",
+        "taxObj": {
+          "fv": "0.00",
+          "v": "0.0"
+        },
+        "grossAmount": "90",
+        "grossAmountObj": {
+          "fv": "90.00",
+          "v": "90.0"
+        },
+        "appName": "Direct Debit",
+        "appCode": "COL-DIRECT-DEBIT",
+        "priceUnitLabel": "",
+        "priceMethodType": "QUANTITY",
+        "unspc": "",
+        "adjustment": "false",
+        "itemType": "BILL_ITEM",
+        "svcTemplateId": "3b09f2d9-6b8b-48be-99df-214b78dce624",
+        "svcTemplateName": "",
+        "svcTemplateDescription": "",
+        "rca": "N",
+        "ct": "Usage",
+        "uom": "EA",
+        "totalAmount": "90",
+        "totalAmountObj": {
+          "fv": "90.00",
+          "v": "90.0"
+        },
+        "invoiceDirection": "Payin",
+        "unitPriceActual": "3",
+        "unitPriceActualObj": {
+          "fv": "3.00",
+          "v": "3.0"
+        },
+        "quantityActual": "30",
+        "quantityActualObj": {
+          "fv": "30.00",
+          "v": "30.0"
+        },
+        "customFields": ""
+      },
+      {
+        "billId": "c2befc95-06eb-4aa5-a0c5-940a63d32bd2",
+        "description": "Cash Pickup / Delivery Fee",
+        "quantity": "9",
+        "quantityObj": {
+          "fv": "9.00",
+          "v": "9.0"
+        },
+        "unitPrice": "20",
+        "unitPriceObj": {
+          "fv": "20.00",
+          "v": "20.0"
+        },
+        "amount": "180",
+        "amountObj": {
+          "fv": "180.00",
+          "v": "180.0"
+        },
+        "discount": "0",
+        "discountObj": {
+          "fv": "0.00",
+          "v": "0.0"
+        },
+        "netCharge": "0",
+        "netChargeObj": {
+          "fv": "0.00",
+          "v": "0.0"
+        },
+        "tax": "0",
+        "taxObj": {
+          "fv": "0.00",
+          "v": "0.0"
+        },
+        "grossAmount": "180",
+        "grossAmountObj": {
+          "fv": "180.00",
+          "v": "180.0"
+        },
+        "appName": "Cash Pickup/Delivery",
+        "appCode": "COL-LOC-CHQ-DEP",
+        "priceUnitLabel": "",
+        "priceMethodType": "QUANTITY",
+        "unspc": "",
+        "adjustment": "false",
+        "itemType": "BILL_ITEM",
+        "svcTemplateId": "8dd159e1-c60d-485a-896b-b8d578062ecf",
+        "svcTemplateName": "",
+        "svcTemplateDescription": "",
+        "rca": "N",
+        "ct": "Usage",
+        "uom": "EA",
+        "totalAmount": "180",
+        "totalAmountObj": {
+          "fv": "180.00",
+          "v": "180.0"
+        },
+        "invoiceDirection": "Payin",
+        "unitPriceActual": "20",
+        "unitPriceActualObj": {
+          "fv": "20.00",
+          "v": "20.0"
+        },
+        "quantityActual": "9",
+        "quantityActualObj": {
+          "fv": "9.00",
+          "v": "9.0"
+        },
+        "customFields": ""
+      },
+      {
+        "billId": "2122694b-f361-4d5d-b6d6-1713637d1047",
+        "description": "Cheque Scanning Fee",
+        "quantity": "247",
+        "quantityObj": {
+          "fv": "247.00",
+          "v": "247.0"
+        },
+        "unitPrice": "2",
+        "unitPriceObj": {
+          "fv": "2.00",
+          "v": "2.0"
+        },
+        "amount": "494",
+        "amountObj": {
+          "fv": "494.00",
+          "v": "494.0"
+        },
+        "discount": "0",
+        "discountObj": {
+          "fv": "0.00",
+          "v": "0.0"
+        },
+        "netCharge": "0",
+        "netChargeObj": {
+          "fv": "0.00",
+          "v": "0.0"
+        },
+        "tax": "0",
+        "taxObj": {
+          "fv": "0.00",
+          "v": "0.0"
+        },
+        "grossAmount": "494",
+        "grossAmountObj": {
+          "fv": "494.00",
+          "v": "494.0"
+        },
+        "appName": "Cheque Scanning",
+        "appCode": "COL-LOC-CHQ-ENC",
+        "priceUnitLabel": "",
+        "priceMethodType": "QUANTITY",
+        "unspc": "",
+        "adjustment": "false",
+        "itemType": "BILL_ITEM",
+        "svcTemplateId": "e690a37f-1b57-406f-ad4d-3f02fdcd4fc2",
+        "svcTemplateName": "",
+        "svcTemplateDescription": "",
+        "rca": "N",
+        "ct": "Usage",
+        "uom": "EA",
+        "totalAmount": "494",
+        "totalAmountObj": {
+          "fv": "494.00",
+          "v": "494.0"
+        },
+        "invoiceDirection": "Payin",
+        "unitPriceActual": "2",
+        "unitPriceActualObj": {
+          "fv": "2.00",
+          "v": "2.0"
+        },
+        "quantityActual": "247",
+        "quantityActualObj": {
+          "fv": "247.00",
+          "v": "247.0"
+        },
+        "customFields": ""
+      }
+    ],
+    "payoutInvoice": "false",
+    "tenantLogo": "classpath:images/f9b51807-820d-4d02-9295-31c26aa21fe6/main-logo.png",
+    "summaryLine1": "",
+    "summaryLine2": "",
+    "fromDateStr": "03-01-2025",
+    "toDateStr": "03-31-2025",
+    "dateStr": "04-01-2025",
+    "fullName": "Shahed Noureddine",
+    "email": "shahed.noureddine@testmail.com",
+    "adjustmentAmount": "0",
+    "adjustmentAmountObj": {
+      "fv": "0.00",
+      "v": "0.0"
+    },
+    "totalDueAmount": "944",
+    "totalDueAmountObj": {
+      "fv": "944.00",
+      "v": "944.0"
+    },
+    "subTotalAmount": "944",
+    "subTotalAmountObj": {
+      "fv": "944.00",
+      "v": "944.0"
+    },
+    "creditAmount": "0",
+    "creditAmountObj": {
+      "fv": "0.00",
+      "v": "0.0"
+    },
+    "discountAmount": "0",
+    "discountAmountObj": {
+      "fv": "0.00",
+      "v": "0.0"
+    },
+    "invoiceHistoricalSupportData": {
+      "taxInfoGlCostCenter": "1522",
+      "taxJurisdictionPresent": "false",
+      "billToPresent": "false"
+    },
+    "tenantTaxInfoDTO": {
+      "version": "0",
+      "versionObj": {
+        "fv": "0",
+        "v": "0"
+      }
+    },
+    "poNumber": "",
+    "contractDataDetails": {
+      "name": "AkzoNobel Group Deal",
+      "poNumber": "",
+      "customerId": "",
+      "customerName": ""
+    },
+    "parentAccount": {
+      "id": "301a9d60-ca1a-4ddf-9b21-743a42971129",
+      "name": "AkzoNobel Treasury Center",
+      "number": "ACCOUNT-Nov-0005",
+      "level": "1",
+      "levelObj": {
+        "fv": "1",
+        "v": "1"
+      },
+      "parentContactInfo": {
+        "__type__": "ContactInfo",
+        "AccountId": "301a9d60-ca1a-4ddf-9b21-743a42971129",
+        "CreatedBy": "964a1c95-1c82-46c5-8963-ac5742659ea0",
+        "CreatedDate": "2025-11-04T08:45:23",
+        "CreatedDateObj": {
+          "date": "11/04/2025",
+          "time": "08:45 AM"
+        },
+        "EmailTo": "shafiqa.jumana@testmail.com",
+        "FirstName": "Shafiqa",
+        "Id": "99b5932d-35a9-439d-a493-8c735b1a9a96",
+        "LastName": "Jumana",
+        "ModifiedBy": "964a1c95-1c82-46c5-8963-ac5742659ea0",
+        "ModifiedDate": "2025-11-04T08:45:23",
+        "ModifiedDateObj": {
+          "date": "11/04/2025",
+          "time": "08:45 AM"
+        },
+        "OrgId": "b056f065-4078-43c8-abfe-52f5cd1c747c"
+      },
+      "parentAddress": {
+        "__type__": "Address",
+        "AccountId": "301a9d60-ca1a-4ddf-9b21-743a42971129",
+        "AddressType": "780d71f9-df6e-448f-a997-ea87993e5027",
+        "city": "Dubai",
+        "CountryId": "d05267e2-3ca1-4995-89c4-6a704230ebe0",
+        "CreatedBy": "964a1c95-1c82-46c5-8963-ac5742659ea0",
+        "CreatedDate": "2025-11-04T09:43:01",
+        "CreatedDateObj": {
+          "date": "11/04/2025",
+          "time": "09:43 AM"
+        },
+        "Id": "cba9ae5c-7b97-4ed5-99cb-b56dcf172989",
+        "Line1": "P.O Box 45167",
+        "ModifiedBy": "964a1c95-1c82-46c5-8963-ac5742659ea0",
+        "ModifiedDate": "2025-11-04T09:43:01",
+        "ModifiedDateObj": {
+          "date": "11/04/2025",
+          "time": "09:43 AM"
+        },
+        "OrgId": "b056f065-4078-43c8-abfe-52f5cd1c747c",
+        "PrimaryContactId": "99b5932d-35a9-439d-a493-8c735b1a9a96",
+        "State": "Dubai",
+        "ZipCode": "45167"
+      }
+    },
+    "displayLUT": "false",
+    "invoiceType": "GENERATED",
+    "invoiceTypeId": "efc069af-6bc2-49cd-aca9-670f1a7bf593",
+    "creditIncludeTax": "false",
+    "invoiceDirection": "PAYIN"
+  }
+}

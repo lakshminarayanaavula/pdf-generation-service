@@ -1,0 +1,26 @@
+{
+  "billToAddress": {
+    "line1": "456 Oak Avenue, Suite 200",
+    "line2": "Building B",
+    "city": "San Francisco",
+    "state": "CA",
+    "postalCode": "94102",
+    "country": "USA"
+  },
+  "companyAddress": {
+    "line1": "1000 Commerce Drive",
+    "line2": "Floor 5",
+    "city": "New York",
+    "state": "NY",
+    "postalCode": "10001",
+    "country": "USA"
+  },
+  "paymentReceipt": {
+    "id": 3001,
+    "receiptNumber": "RCP-2025-008942",
+    "invoiceId": 1001,
+    "amount": 39853.34,
+    "paymentDate": "2025-03-01"
+  },
+  "receiptNotes": "Thank you for your payment. This receipt confirms payment for Invoice INV-2025-002847. Payment method: Wire transfer. Transaction reference: TXN-20250301-8842. Please retain this receipt for your records."
+}

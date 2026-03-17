@@ -1,0 +1,39 @@
+{
+  "billToAddress": {
+    "line1": "789 Pacific Blvd, Suite 400",
+    "line2": "Tech Park West",
+    "city": "Austin",
+    "state": "TX",
+    "postalCode": "78701",
+    "country": "USA"
+  },
+  "companyAddress": {
+    "line1": "1000 Commerce Drive",
+    "line2": "Floor 5",
+    "city": "New York",
+    "state": "NY",
+    "postalCode": "10001",
+    "country": "USA"
+  },
+  "salesOrder": {
+    "id": 2001,
+    "orderNumber": "SO-2025-001562",
+    "accountId": 50042,
+    "orderDate": "2025-02-10",
+    "totalAmount": 45250.00,
+    "status": "CONFIRMED"
+  },
+  "orderNotes": "Delivery requested within 15 business days. Contact procurement@customer.com for shipping instructions. PO Reference: PO-2025-8842.",
+  "termsAndConditions": [
+    {"section": "Payment Terms", "text": "Net 30 from invoice date. Payment by wire transfer or ACH preferred."},
+    {"section": "Delivery", "text": "FOB origin. Risk of loss passes to Buyer upon delivery to carrier."},
+    {"section": "Warranty", "text": "Standard 12-month warranty from delivery date. Extended warranty available upon request."},
+    {"section": "Limitation of Liability", "text": "Seller's liability shall not exceed the total order value."},
+    {"section": "Cancellation", "text": "Orders may be cancelled within 24 hours at no charge. After 24 hours, restocking fee may apply."},
+    {"section": "Returns", "text": "Defective goods may be returned within 30 days with RMA. Non-defective returns subject to 15% restocking fee."},
+    {"section": "Confidentiality", "text": "Both parties agree to keep commercial terms and pricing confidential."},
+    {"section": "Governing Law", "text": "This order is governed by the laws of the State of New York."},
+    {"section": "Force Majeure", "text": "Neither party shall be liable for delays due to circumstances beyond reasonable control."},
+    {"section": "Acceptance", "text": "Buyer's order constitutes acceptance of these terms unless otherwise agreed in writing."}
+  ]
+}
